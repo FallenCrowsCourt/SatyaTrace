@@ -1,0 +1,7 @@
+streamlit>=1.40
+pymupdf
+opencv-python-headless
+pillow
+numpy
+pandas
+fpdf2
